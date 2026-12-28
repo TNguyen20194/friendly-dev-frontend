@@ -42,7 +42,7 @@ const BlogPostDetailsPage = ({ loaderData }: BlogPostDetailPageProps) => {
         {postMeta.title}
       </h1>
       <p className="text-sm text-gray-100 mb-6">
-        {new Date(postMeta.date).toLocaleDateString()}
+        {new Date(postMeta.date).toDateString()}
       </p>
 
       <div className="prose prose-invert max-w-none mb-12">
