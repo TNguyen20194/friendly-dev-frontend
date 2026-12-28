@@ -6,5 +6,13 @@ export type Project = {
   url: string;
   date: string;
   category: string;
-  feature: boolean;
+  featured: boolean;
+};
+
+export type PostMeta = {
+  id: string;
+  slug: string;
+  title: string;
+  excerpt: string;
+  date: string;
 };
