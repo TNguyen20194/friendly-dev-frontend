@@ -18,7 +18,7 @@ export async function loader({
   const url = new URL(request.url);
 
   const [projectRes, postRes] = await Promise.all([
-    fetch(`${import.meta.env.VITE_API_URL}/projects`),
+    fetch(`${import.meta.env.VITE_API_URL}/projects?populate=*`),
     fetch(new URL("/posts-meta.json", url)),
   ]);
 
